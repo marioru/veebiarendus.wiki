@@ -98,7 +98,11 @@ Logo tegin ise Adobe Illustratoris.
 
 ## Saidil on üles ühe lehe või selle osa ulatuses A-B testimine (nt Google Analytcs’i kaudu) (näiteks kontaktivorm erinevate väljadega).
 
-!!!!!!!!!!!!!!!
+Tõmbasin alla [Simple Page Tester](https://wordpress.org/plugins/simple-page-tester/) plugini ning võtsin testimiseks ette oma esilehe kujunduse.
+
+![test](https://github.com/marioru/veebiarendus/blob/master/Screen%20Shot%202018-01-15%20at%2008.29.31.png)
+![test1](https://github.com/marioru/veebiarendus/blob/master/Screen%20Shot%202018-01-15%20at%2008.32.59.png)
+![test2](https://github.com/marioru/veebiarendus/blob/master/Screen%20Shot%202018-01-15%20at%2008.33.20.png)
 
 ## Saidil on vähemalt ühe sotsiaalvõrgustiku (Twitter, Instagram, Facebook) postituste voog.
 
