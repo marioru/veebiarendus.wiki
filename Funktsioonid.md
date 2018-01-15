@@ -1,7 +1,10 @@
 ## Saidil on HTTPS ja kasutakse muid turvalisuse norme (nt admin kataloogile on ligipääs keelatud).
 Saidil on paigaldatud HTTPS ning admin kataloogile saab ligi ainult kasutaja ja parooliga. Lisasin ka [Theme my login](https://wordpress.org/plugins/theme-my-login/) plug-in millega panin peale funktsiooni et kui admin lehele 5 korda valesti sisse logid, sulgeb see lehe tunniks ajaks. Samast kohast on võimalus sisse lülitada ka funktsioon et admin kataloogile on ligipäes üldsegist võimatu läbi wp-login.php lehe.
 ![HTTPS](https://github.com/marioru/veebiarendus/blob/master/Screen%20Shot%202018-01-15%20at%2003.10.55.png)
+![plug-in](https://github.com/marioru/veebiarendus/blob/master/Screen%20Shot%202018-01-15%20at%2003.17.15.png)
 ## Saidil on näidissisu piisavas mahus. Lehestik paistab korralik ja ei ole liigseid komponente, mida ei kasutata. Lorem, Hipster, Pirate jm Ipsum ei ole lubatud.
+Theme on saidil puhas ning sisu panin nii palju, et igal pageil oleks midagi olemas. Üleliikset minu silmis pole ning Lorem, Hipster jadajada puudub, kuigi draftis seisab [Cat Ipsum](http://www.catipsum.com/)'i poolt genereeritud tekst sest see lihtsalt oli nii vahva, et tahaks kohe random postituse teha(pildil olemas draft vaade).
+![draft](https://github.com/marioru/veebiarendus/blob/master/Screen%20Shot%202018-01-15%20at%2003.56.00.png)
 ## Saidil on kasutusel oma Post Type nt sündmus/arvustus/vms ja on olemas vastav vaade nt /uritused vms. Post Type on ise loodud, mitte ei ole valmislahendus. Post Type’i ja sellele kohase vaate loomiseks võib kasutada mingisugust lisateeki. E-poe puhul on tootel eriväli nt kaunisus, mehelikkus, naiselikkus (1-10) vms.
 ## Saidil saab lisada kommentaare postitustele või e-poe puhul toodetele, soovitavalt eraldi lisatud DISQUS vms, mitte sisseehitatud moodul.
 ## Saidil on kontaktivorm, mis kasutab spämmitõrjeks reCAPTCHA‘t või muud alternatiivi.
