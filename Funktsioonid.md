@@ -67,7 +67,7 @@ Selle sain kõrvale lisatud Appearance->Widgets'ite alt.
 
 Kuna ei osanud hetke seisuga midagi targemat sinna panna siis näitab RSS hetkel mu Veebisaidi arendus ja haldus [Veebisaidi arendus ja haldus](mko3inc.wordpress.com) postitusi.
 
-[RSS](https://github.com/marioru/veebiarendus/blob/master/Screen%20Shot%202018-01-15%20at%2005.50.55.png)
+![RSS](https://github.com/marioru/veebiarendus/blob/master/Screen%20Shot%202018-01-15%20at%2005.50.55.png)
 
 ## Saidil on saidikaart XML kujul (ingl sitemap).
 
