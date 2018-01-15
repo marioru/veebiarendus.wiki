@@ -14,7 +14,9 @@ Theme on saidil puhas ning sisu panin nii palju, et igal pageil oleks midagi ole
 
 
 ## Saidil saab lisada kommentaare postitustele või e-poe puhul toodetele, soovitavalt eraldi lisatud DISQUS vms, mitte sisseehitatud moodul.
+
 Saidile on lisatud [DISQUS](https://disqus.com/) millega  saab anda kommentaare blogi postituste all.
+
 [comments](https://github.com/marioru/veebiarendus/blob/master/Screen%20Shot%202018-01-15%20at%2004.46.28.png)
 
 ## Saidil on kontaktivorm, mis kasutab spämmitõrjeks reCAPTCHA‘t või muud alternatiivi.
