@@ -27,7 +27,7 @@ Kontaktivormi jaoks lisasin lehele plugin [Contact Form 7](https://wordpress.org
 
 Lõpuks ei lasknud veel WordPress e-kirju läbi, probleemile leitsin lahenduse sellest artiklist : [Setting up Gmail SMTP using OAuth Protocol](http://www.wpbeginner.com/plugins/how-to-send-email-in-wordpress-using-the-gmail-smtp-server/)
 
-(https://github.com/marioru/veebiarendus/blob/master/Screen%20Shot%202018-01-15%20at%2004.52.02.png)
+![kaitse](https://github.com/marioru/veebiarendus/blob/master/Screen%20Shot%202018-01-15%20at%2004.52.02.png)
 
 ## Saidile on lisatud Google Analytics või alternatiiv.
 
