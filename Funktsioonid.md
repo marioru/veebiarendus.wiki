@@ -100,8 +100,11 @@ Logo tegin ise Adobe Illustratoris.
 
 Tõmbasin alla [Simple Page Tester](https://wordpress.org/plugins/simple-page-tester/) plugini ning võtsin testimiseks ette oma esilehe kujunduse.
 
+_### TEST_
 ![test](https://github.com/marioru/veebiarendus/blob/master/Screen%20Shot%202018-01-15%20at%2008.29.31.png)
+_### VAR1:_
 ![test1](https://github.com/marioru/veebiarendus/blob/master/Screen%20Shot%202018-01-15%20at%2008.32.59.png)
+_### VAR2:_
 ![test2](https://github.com/marioru/veebiarendus/blob/master/Screen%20Shot%202018-01-15%20at%2008.33.20.png)
 
 ## Saidil on vähemalt ühe sotsiaalvõrgustiku (Twitter, Instagram, Facebook) postituste voog.
