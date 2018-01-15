@@ -31,7 +31,7 @@ Lõpuks ei lasknud veel WordPress e-kirju läbi, probleemile leitsin lahenduse s
 
 ## Saidile on lisatud Google Analytics või alternatiiv.
 
-Selle funktsiooni sain kätte siit:[Google Analytics](analytics.google.com) .
+Selle funktsiooni sain kätte siit:[Google Analytics](https://analytics.google.com/analytics/web/) .
 
 ![analystics](https://github.com/marioru/veebiarendus/blob/master/Screen%20Shot%202018-01-15%20at%2005.08.11.png)
 
