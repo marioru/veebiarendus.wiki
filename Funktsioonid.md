@@ -9,8 +9,9 @@ Theme on saidil puhas ning sisu panin nii palju, et igal pageil oleks midagi ole
 
 ## Saidil on kasutusel oma Post Type nt sündmus/arvustus/vms ja on olemas vastav vaade nt /uritused vms. Post Type on ise loodud, mitte ei ole valmislahendus. Post Type’i ja sellele kohase vaate loomiseks võib kasutada mingisugust lisateeki. E-poe puhul on tootel eriväli nt kaunisus, mehelikkus, naiselikkus (1-10) vms.
 
+Selle jaoks sai alla tõmmatud [Custom Post Type UI](https://wordpress.org/plugins/custom-post-type-ui/) plugin ning lisasin endale Work post type'i.
 
-!!!!!!!!!!!!!
+![post type](https://github.com/marioru/veebiarendus/blob/master/Screen%20Shot%202018-01-15%20at%2009.04.55.png)
 
 
 ## Saidil saab lisada kommentaare postitustele või e-poe puhul toodetele, soovitavalt eraldi lisatud DISQUS vms, mitte sisseehitatud moodul.
